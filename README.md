@@ -25,7 +25,7 @@ Athena preserves contributor-specific checklist values and natural-language reas
 Its integrated architecture connects checklist evaluation, Governance Trigger Evaluation, the Three-Part Threshold Architecture, Threshold Judgment, Decision Path Controller, Path A/B/C, Runtime Enforcement, Authority Return, Structured Human Deliberation, Controlled Re-entry, Governance Record, Controlled Learning, and Controlled Feedback and Revision Governance.
 
 - [Athena Governance Architecture Repository](https://github.com/Heomussi/Athena-Governance-Architecture)
-- [Current Position Paper v0.5](https://github.com/Heomussi/Athena-Governance-Architecture/blob/main/Athena_Position_Paper_v0.5_EN_RightsMarked.pdf)
+- [Current Position Paper v0.5](https://github.com/Heomussi/Athena-Governance-Architecture/blob/main/Athena_Position_Paper_v0.5.pdf)
 - [Historical Position Paper v0.3](https://github.com/Heomussi/Athena-Governance-Architecture/blob/main/Athena_Governance_Architecture_Position_Paper_v0.3.pdf)
 - [Copyright & IP licensing information](https://github.com/Heomussi/Athena-Governance-Architecture/blob/main/IP_NOTICE.md)
 
